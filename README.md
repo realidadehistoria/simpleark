@@ -219,9 +219,9 @@ Las principales áreas de validación han sido:
 | Portabilidad | Exportación TSV |
 | ARK-CAICYT | Asignación y resolución de identificadores compatibles |
 
-La integración con ARK-CAICYT ha sido validada en la familia PKP 3.5.x. CSL-JSON y RIS también han sido probados en esta familia.
+La integración con ARK-CAICYT fue validada en todas las versiones y para todas las de módulos PKP. CSL-JSON y RIS también fueron probados.
 
-El alcance de las pruebas depende de las funcionalidades disponibles en cada plataforma. La validación funcional no constituye una auditoría integral de seguridad ni una certificación de todas las combinaciones posibles.
+El alcance de las pruebas depende de las funcionalidades disponibles en cada plataforma. Nuestros recursos limitados no permiten declarar una auditoría integral de seguridad ni una certificación de todas las combinaciones posibles, cada editor/a debe tomar las medidas necesarias de pruebas al momento de instalar.
 
 ## Instalación
 
@@ -246,9 +246,9 @@ La distribución para OJS 2.x incluye adicionalmente una sentencia SQL de recupe
 
 Las distribuciones para plataformas antiguas tienen como propósito facilitar la identificación persistente de publicaciones existentes, la continuidad de sus vinculaciones y su futura migración tecnológica.
 
-Las versiones antiguas de OJS y PHP pueden presentar vulnerabilidades de seguridad debido a la finalización de sus ciclos de mantenimiento. Se recomienda actualizar las plataformas cuando existan las condiciones técnicas y económicas necesarias.
+Las versiones antiguas de OJS y PHP pueden presentar vulnerabilidades de seguridad debido a la finalización de sus ciclos de mantenimiento. Se recomienda actualizar las plataformas cuando existan las condiciones técnicas y económicas necesarias. En casos extremos, el uso de Simple ARK (PubID) en OJS antiguos puede útil para descargar la TSV con todas los ARK y sus vinculaciones de tal forma que se puedan redirigir rutas perdidas durante migraciones.
 
-## Desarrollo futuro
+## Desarrollo futuro en el contexto Simple ARK
 
 - Historial de identificadores y vinculaciones.
 - Gestión de registros retirados.
@@ -262,9 +262,7 @@ Las versiones antiguas de OJS y PHP pueden presentar vulnerabilidades de segurid
 
 **Titular de los derechos de autor de los desarrollos propios:** Ismael Cáceres-Correa.
 
-**Filiación:** Realidad e Historia, Chile.
-
-**Organización:** Sociedad Realidad e Historia.
+**Organización:** Sociedad Realidad e Historia, Concepción, Chile.
 
 **Repositorio:** https://github.com/realidadehistoria/simpleark
 
