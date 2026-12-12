@@ -1,8 +1,8 @@
 # Simple ARK
 
-**Infraestructura tecnológica para la gestión autónoma de identificadores persistentes ARK en la comunicación científica.**
+**Infraestructura tecnológica para la gestión autónoma de identificadores persistentes ARK en la comunicación académica.**
 
-Proyecto desarrollado por Ismael Cáceres-Correa, en el marco de Sociedad Realidad e Historia, Chile.
+Proyecto desarrollado por Ismael Cáceres-Correa, en el marco de la Sociedad Realidad e Historia, Concepción, Chile.
 
 ## Presentación
 
