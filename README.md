@@ -1,6 +1,6 @@
 # Simple ARK
 
-[![Español](https://img.shields.io/badge/Espa%C3%B1ol-0969da?style=for-the-badge)](./README.md) [![English](https://img.shields.io/badge/English-57606a?style=for-the-badge)](./README.en.md) [![Português do Brasil](https://img.shields.io/badge/Portugu%C3%AAs%20do%20Brasil-57606a?style=for-the-badge)](./README.pt-BR.md)
+[![Español](https://img.shields.io/badge/Espa%C3%B1ol-0969da?style=for-the-badge)](./README.md) [![English](https://img.shields.io/badge/English-57606a?style=for-the-badge)](./README.en.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs%20do%20Brasil-57606a?style=for-the-badge)](./README.pt-BR.md)
 
 **Infraestructura tecnológica para la gestión autónoma de identificadores persistentes ARK en la comunicación académica.**
 
