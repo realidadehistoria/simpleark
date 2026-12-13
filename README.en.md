@@ -277,3 +277,35 @@ Distribution and reuse conditions are specified in the licenses accompanying eac
 - ARK-CAICYT: https://id.caicyt.gov.ar/index.php/
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
+
+## Transparency Statement on the Use of Generative Artificial Intelligence
+
+Simple ARK is a project conceived and directed by Ismael Cáceres-Correa, a History and Geography teacher with a degree in Education who also works in the editorial management of scholarly journals and whose professional training is outside the field of computer engineering. This disclosure is considered important for reasons of honesty and transparency, but also to demonstrate that independent technology projects can be undertaken by drawing on the technological opportunities available today.
+
+The project was developed with the assistance of generative artificial intelligence tools, primarily OpenAI's ChatGPT, through an iterative process of design, implementation, experimentation, evaluation, and correction. The earliest documented development work dates back to November 5, 2024. The project adopted its current name in 2025, and the software has been used in production environments by four scholarly journals since that year. The first public release of Simple ARK took place on December 13, 2026.
+
+### Role of artificial intelligence
+
+- **Conceptualization and design:** assistance in evaluating the author's proposals, exploring technical alternatives, and defining software solutions.
+- **Documentary research:** analysis of technical documentation, ARK specifications, and the structure of PKP applications.
+- **Software development:** generation and modification of source code, adaptation to different technological environments, identification of errors, and proposals for optimization.
+- **Evaluation:** assistance in designing tests, analyzing results, identifying limitations, and formulating solutions.
+- **Documentation:** assistance in drafting, reviewing, organizing, and translating technical documentation.
+
+### Intellectual authorship and human contribution
+
+The conception of the project, the identification of the needs that motivated its development, its underlying social rationale, the definition of its objectives and functional requirements, and decisions concerning the behavior of the software are attributable to its author.
+
+The knowledge acquired through experience in editorial management and the day-to-day use of PKP applications guided the development of Simple ARK. Proposals generated using artificial intelligence underwent iterative processes of evaluation, acceptance, modification, or rejection in accordance with the objectives and criteria established by the author.
+
+The author studied the technical documentation, paying particular attention to software licenses, cross-platform compatibility requirements, ARK specifications, and the security mechanisms of the installations. He identified inconsistencies, challenged technical proposals, and put forward alternatives whenever artificial intelligence suggested unnecessarily complex developments for problems that could be addressed using simpler technologies and procedures.
+
+Functional testing in operational installations was conducted by the author, who evaluated the results, identified problems, requested the necessary corrections, and determined the acceptance of the various versions and their readiness for public distribution.
+
+### Responsibility
+
+The author assumes responsibility for the decisions made throughout development, the features incorporated into the software, and its public release. The contribution of artificial intelligence to the production of the source code and documentation is expressly acknowledged, while respecting the authorship and licenses of third-party components incorporated into the project.
+
+This statement draws on the Artificial Intelligence Transparency Declaration (AITD) Model v1.1 by Santamarina, Authier, and Sohail (2026), adapted to the context of software development.
+
+https://doi.org/10.5281/zenodo.18601557
