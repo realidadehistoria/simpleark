@@ -277,3 +277,37 @@ Las condiciones de distribución y reutilización se establecen en las licencias
 - ARK-CAICYT: https://id.caicyt.gov.ar/index.php/
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
+
+
+
+## Declaración de transparencia sobre el uso de inteligencia artificial generativa
+
+Simple ARK es un proyecto concebido y dirigido por Ismael Cáceres-Correa, profesor de Historia y Geografía, licenciado en Educación y dedicado también a la gestión editorial de revistas científicas, cuya formación profesional no corresponde al ámbito de la ingeniería informática. Se considera importante declararlo por razones de honestidad y transparencia, pero también para demostrar que es posible emprender proyectos tecnológicos independientes aprovechando las posibilidades que ofrecen las tecnologías de nuestro tiempo.
+
+El desarrollo del proyecto se realizó con asistencia de herramientas de inteligencia artificial generativa, principalmente ChatGPT, de OpenAI, mediante un proceso iterativo de diseño, implementación, experimentación, evaluación y corrección. Los primeros trabajos de desarrollo documentados se remontan al 5 de noviembre de 2024. Durante 2025, el proyecto adoptó su denominación actual y, desde ese mismo año, el software se ha utilizado en entornos de producción de cuatro revistas científico-académicas. La primera distribución pública de Simple ARK se realizó el 13 de diciembre de 2026.
+
+### Participación de la inteligencia artificial
+
+- **Conceptualización y diseño:** asistencia en la evaluación de las propuestas del autor, exploración de alternativas técnicas y definición de soluciones informáticas.
+- **Investigación documental:** análisis de documentación técnica, especificaciones de ARK y estructuras de los aplicativos de PKP.
+- **Desarrollo de software:** generación y modificación de código fuente, adaptación a diferentes entornos tecnológicos, identificación de errores y propuestas de optimización.
+- **Evaluación:** asistencia en el diseño de pruebas, análisis de resultados, identificación de limitaciones y formulación de soluciones.
+- **Documentación:** asistencia en la redacción, revisión, organización y traducción de la documentación técnica.
+
+### Autoría intelectual y participación humana
+
+La concepción del proyecto, la identificación de las necesidades que motivaron su desarrollo, su fundamentación social, la definición de sus objetivos, los requerimientos funcionales y las decisiones sobre el comportamiento del software corresponden a su autor.
+
+El conocimiento adquirido mediante la experiencia en la gestión editorial y el uso cotidiano de los aplicativos de PKP orientó el desarrollo de Simple ARK. Las propuestas generadas mediante inteligencia artificial fueron sometidas a procesos iterativos de evaluación, aceptación, modificación o rechazo, de acuerdo con los objetivos y criterios establecidos por el autor.
+
+El autor estudió la documentación técnica, prestando especial atención a las licencias de software, las condiciones de compatibilidad entre plataformas, las especificaciones de ARK y los mecanismos de seguridad de las instalaciones. Identificó contradicciones, cuestionó propuestas técnicas y planteó alternativas cuando la inteligencia artificial sugirió desarrollos innecesariamente complejos para situaciones que podían resolverse mediante tecnologías y procedimientos más sencillos.
+
+Las pruebas funcionales en instalaciones operativas fueron realizadas por el autor, quien evaluó los resultados, identificó problemas, solicitó las correcciones correspondientes y determinó la aceptación de las distintas versiones y su preparación para la distribución pública.
+
+### Responsabilidad
+
+El autor asume la responsabilidad por las decisiones adoptadas durante el desarrollo, las funcionalidades incorporadas y la publicación del software. Se reconoce expresamente la participación de la inteligencia artificial en la producción del código fuente y la documentación, respetando asimismo la autoría y las licencias de los componentes de terceros incorporados al proyecto.
+
+Esta declaración se inspira en el Modelo de Declaración de Transparencia sobre el Uso de Inteligencia Artificial (AITD) v1.1 de Santamarina, Authier y Sohail (2026), adaptado al contexto del desarrollo de software.
+
+https://doi.org/10.5281/zenodo.18601557
