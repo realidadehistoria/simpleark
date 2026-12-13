@@ -1,0 +1,627 @@
+# English translations for Simple ARK (PubID).
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Simple ARK (PubID) project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple ARK (PubID) OPS\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-25 06:48+0000\n"
+"PO-Revision-Date: 2026-11-25 06:48+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "plugins.pubIds.simplearkpubid.description"
+msgstr "Assign, manage, resolve and export independent ARK identifiers for each preprint version in OPS."
+
+msgid "plugins.pubIds.simplearkpubid.displayName"
+msgstr "Simple ARK (PubID)"
+
+msgid "plugins.pubIds.simplearkpubid.editor.ark"
+msgstr "ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.arkNotUnique"
+msgstr "This ARK is already registered for another publication on this server."
+
+msgid "plugins.pubIds.simplearkpubid.editor.assignArk"
+msgstr "Assign ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.clearArk"
+msgstr "Clear ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.invalidArk"
+msgstr "The ARK does not have a valid format."
+
+msgid "plugins.pubIds.simplearkpubid.editor.manualArkHint"
+msgstr "Enter the complete identifier as ark:NAAN/name or ark:/NAAN/name. Both forms are valid and the entered form will be preserved."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingParts"
+msgstr "Required data is missing to generate the ARK."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingPrefix"
+msgstr "The ARK must use the NAAN configured in {$arkPrefix}."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter"
+msgstr "Next alphanumeric value"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter.invalid"
+msgstr "The alphanumeric counter must be an integer equal to or greater than 0."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connect"
+msgstr "Connect API"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connected"
+msgstr "API connected"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionFailed"
+msgstr "Could not connect to Simple ARK. Check the URL, token, and NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionRequired"
+msgstr "Connect to Simple ARK before selecting API assignment."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.expired"
+msgstr "The Simple ARK token is no longer valid. Reconnect the API with the current token."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.inactive"
+msgstr "API connection is inactive."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidResponse"
+msgstr "Simple ARK did not return a valid API response. Check that the URL points to the API service and not an administrative page."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidUrl"
+msgstr "Enter the full HTTPS URL of the Simple ARK API, ending in /api/index.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.naanMismatch"
+msgstr "The NAAN for this context does not match the NAAN configured in Simple ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.token"
+msgstr "Simple ARK token"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.tokenHelp"
+msgstr "Paste the token to establish the connection. It will not be displayed again."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.url"
+msgstr "Simple ARK API URL"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.urlHelp"
+msgstr "Enter the complete HTTPS URL for the independent Simple ARK API, ending in /api/index.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkInfo"
+msgstr "For more information about ARK identifiers and how to obtain a NAAN (free of charge), visit https://arks.org"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix"
+msgstr "ARK prefix and NAAN"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.description"
+msgstr "Enter the ARK label and NAAN in modern ark:NAAN or classic ark:/NAAN form (for example, ark:12345 or ark:/12345). For ARK CAICYT, the NAAN is the letter s followed by the eight ISSN characters without the hyphen (for example, s12345678 or s1234567x). Enter the classic form ark:/s12345678 or ark:/s1234567x, as appropriate."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.pattern"
+msgstr "Enter a valid ARK label and alphanumeric NAAN. For ARK CAICYT, use the classic form ark:/s12345678 or ark:/s1234567x (ISSN without the hyphen)."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver"
+msgstr "Global resolver base URL"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.description"
+msgstr "Base URL used for public links. When empty, the plugin uses https://n2t.net/."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.invalid"
+msgstr "Enter a valid HTTPS resolver URL without query parameters or fragments."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder"
+msgstr "ARK shoulder"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder.description"
+msgstr "Optional. Use one or two lowercase letters, excluding l and o, followed by a digit from 1 to 9, such as a1 or ab3."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode"
+msgstr "ARK assignment mode"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.api"
+msgstr "Use Simple ARK API"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.apiHelp"
+msgstr "Requires the free Simple ARK application, configured with the same NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.description"
+msgstr "Choose local minting, minting through Simple ARK, or manual entry. Existing ARKs are preserved."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.invalid"
+msgstr "The selected assignment mode is invalid."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.manual"
+msgstr "Manual entry"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.mint"
+msgstr "Code generator"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.assign"
+msgstr "Assign where missing"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.assign"
+msgstr "Assignment complete: {$versions} versions received ARKs; {$skipped} versions with existing identifiers were preserved."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.delete"
+msgstr "Deletion complete: {$versions} ARKs removed."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.reassign"
+msgstr "Reassignment complete: {$versions} versions received new ARKs."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.contextError"
+msgstr "An enabled press could not be identified for this operation."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.csrfFailed"
+msgstr "The form session expired or could not be verified. Close and reopen the plugin settings."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete"
+msgstr "Delete all"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmMessage"
+msgstr "All ARKs registered for this server, including previous versions, will be deleted. Continue?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmTitle"
+msgstr "Confirm ARK deletion"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.description"
+msgstr "Assign ARKs where missing, reassign identifiers, or delete ARKs registered for this server."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.failed"
+msgstr "The operation encountered a problem and was rolled back completely. All ARKs retain their previous state."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.mintModeRequired"
+msgstr "Bulk assignment requires the saved mode to be either local generation or API minting."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign"
+msgstr "Reassign all"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmMessage"
+msgstr "ARKs for published preprint versions will be replaced. This cannot be undone. Continue?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmTitle"
+msgstr "Confirm ARK reassignment"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.requestFailed"
+msgstr "The operation could not be completed. No change was confirmed."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.savedSettings"
+msgstr "Save configuration changes first. Each preprint version receives its own ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.title"
+msgstr "Bulk ARK operations"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.working"
+msgstr "The operation is in progress. Keep this modal open until the result appears."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.countersDescription"
+msgstr "These values indicate the next name proposed by each sequential mode. They are normally updated automatically."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.displayInPreprintLists"
+msgstr "Display ARKs in public preprint lists"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.downloadBindingsSimpleArk"
+msgstr "Download Simple ARK bindings"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enableVorArkRelation"
+msgstr "Allow ARK links between preprints and their published versions of record"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enablePublicationArk"
+msgstr "Enable ARKs for preprint versions"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.button"
+msgstr "Download TSV"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.description"
+msgstr "Download a TSV file with assigned ARKs and canonical URLs for individual preprint versions. Import it into Simple ARK or preserve it as a record."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.title"
+msgstr "Export bindings for Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver"
+msgstr "Local ARK resolution"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.description"
+msgstr "This public route resolves ARKs registered in the current OPS server."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.trailingSlash"
+msgstr "The route communicated to ARK Alliance or N2T must retain its final slash /."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintDescription"
+msgstr "Select the structure used to propose new ARK names when the assignment mode is Code generator."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle"
+msgstr "Minting style"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.alphaSeq5cd"
+msgstr "Sequential alphanumeric (5 characters + check digit)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.invalid"
+msgstr "The selected minting style is invalid."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numRand5cd"
+msgstr "Random numeric (5 digits + check digit)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numSeq5cd"
+msgstr "Sequential numeric (5 digits + check digit)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintTitle"
+msgstr "Automatic minting"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter"
+msgstr "Next numeric value"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter.invalid"
+msgstr "The numeric counter must be an integer between 0 and 99999."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.objects"
+msgstr "Objects and public display"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.shoulder.pattern"
+msgstr "The shoulder must contain one or two lowercase letters, excluding l and o, followed by a digit from 1 to 9."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.advanced"
+msgstr "Advanced options"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.basic"
+msgstr "Basic settings"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.label"
+msgstr "Simple ARK settings"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk"
+msgstr "ARK of the published version of record"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.description"
+msgstr "Enter the published article’s ARK or its HTTPS resolver URL. Only the ARK identifier will be stored."
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.invalid"
+msgstr "Enter a valid ARK identifier or a safe HTTPS ARK resolver URL."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.brand"
+msgstr "Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer"
+msgstr "Local resolution provided by Simple ARK (PubID)."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.afterLink"
+msgstr ". Original code under GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.beforeLink"
+msgstr "Local resolution provided by Simple ARK (PubID),"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.message"
+msgstr "This service resolves ARKs for preprint publications on {$serverName}. Append an ARK to the displayed route to resolve it."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.title"
+msgstr "Local ARK resolver"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.localRoute"
+msgstr "Local resolver route"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound"
+msgstr "The requested ARK does not exist or does not belong to this server."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.badge"
+msgstr "Not found"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.message"
+msgstr "The requested identifier does not exist or does not belong to this server. Check that the complete ARK is correctly entered."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.title"
+msgstr "ARK not found"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.operational"
+msgstr "Operational"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.serviceStatus"
+msgstr "Service status"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.message"
+msgstr "The local ARK resolution service for {$serverName} is operational."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.routeHelp"
+msgstr "This is the local route for resolving this server's ARKs. It must be communicated with the final slash /."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.title"
+msgstr "Service status"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.title"
+msgstr "Resource information"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.pending"
+msgstr "The bibliographic metadata service is not yet available."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.open"
+msgstr "View resource"
+
+msgid "plugins.pubIds.simplearkpubid.citation.prefer"
+msgstr "Prefer ARK as the identifier in bibliographic references"
+
+msgid "plugins.pubIds.simplearkpubid.citation.both"
+msgstr "Also include the DOI when available"
+
+msgid "plugins.pubIds.simplearkpubid.citation.help"
+msgstr "The second option applies only when the first is enabled. Original metadata is not modified."
+
+msgid "plugins.pubIds.simplearkpubid.info.citation"
+msgstr "How to cite"
+
+msgid "plugins.pubIds.simplearkpubid.info.styles"
+msgstr "Citation styles"
+
+msgid "plugins.pubIds.simplearkpubid.info.export"
+msgstr "Export bibliographic information"
+
+msgid "plugins.pubIds.simplearkpubid.info.citationUnavailable"
+msgstr "The citation engine is unavailable for this resource. Structured metadata remains available."
+
+msgid "plugins.pubIds.simplearkpubid.info.ancestor"
+msgstr "The description refers to the registered resource associated with the request:"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy"
+msgstr "NAAN identifier assignment policy"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.scope"
+msgstr "Information declared by the naming authority in the ARK Alliance registry."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.stale"
+msgstr "The last retrieved information is shown; the registry could not be refreshed."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.notReported"
+msgstr "The registry does not report an assignment policy."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.unavailable"
+msgstr "The NAAN policy could not be retrieved."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.source"
+msgstr "View the ARK Alliance registry"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.NR"
+msgstr "Non-reassignment: assigned identifiers are not reused for other resources."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.OP"
+msgstr "Opaque identifiers: recognizable meaning is avoided in assigned names."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.CC"
+msgstr "Check character: a character is added to detect transcription errors."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.LC"
+msgstr "LC: registry code retained; meaning pending confirmation."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.short"
+msgstr "Short and stable suffix lengths will be prioritized to facilitate their use in printed academic citations."
+
+msgid "plugins.pubIds.simplearkpubid.info.version"
+msgstr "Version"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.shoulders"
+msgstr "Shoulders"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders"
+msgstr "Shoulders by section"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.description"
+msgstr "Configure a shoulder for each section. Leave the field blank to mint without a shoulder. Saving these settings does not change existing ARKs."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.empty"
+msgstr "This preprint server has no sections."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.invalid"
+msgstr "Check the section shoulders. They must correspond to sections in this preprint server and follow the specified format."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.caicyt"
+msgstr "For ARK-CAICYT, use the namespace assigned to you and the assignment mode authorized by CAICYT."
+
+msgid "plugins.pubIds.simplearkpubid.editor.uniquenessBusy"
+msgstr "The ARK assignment lock could not be acquired. Please retry after the other operation has finished."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.conflicts"
+msgstr "Conflicting ARKs in this context: {$count}."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.review"
+msgstr "These identifiers are also associated with other objects in this installation. Up to 20 normalized names are shown. Review the associations before deciding on any changes. No ARK has been modified."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.unavailable"
+msgstr "The conflict check could not be completed. Consult the server error log."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.clear"
+msgstr "No ARKs shared by different objects affecting this context were detected. Uniqueness is checked across the installation."
+
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.title"
+msgstr "Optional acknowledgement"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.question"
+msgstr "Would you like to support this work by acknowledging its team?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.description"
+msgstr "When enabled, the following acknowledgement will be displayed on the service-status page, the local resolver, and search-error pages:"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.previewLabel"
+msgstr "Acknowledgement preview"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.scope"
+msgstr "Most visitors will never see these pages. They are intended for people checking the service status or reaching them after an identifier fails to resolve. The acknowledgement is plain text and contains no external links."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line1"
+msgstr "Local resolution provided by Simple ARK (PubID). Original code under GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line2"
+msgstr "Sociedad Realidad e Historia."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.opaqueRand7cc"
+msgstr "Opaque random alphanumeric (7 + check character)"
+
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.title"
+msgstr "Resolver query"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.fallback"
+msgstr "The requested version is not publicly available. A public alternative is offered; it is not the requested version."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.requested"
+msgstr "Requested version"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.version"
+msgstr "Version"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.effective"
+msgstr "Selected ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.versions"
+msgstr "Public versions"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.formats"
+msgstr "Public representations"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.languages"
+msgstr "Representation languages"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.uiLanguages"
+msgstr "Interface languages"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.partof"
+msgstr "Is part of"
+
+msgid "plugins.pubIds.simplearkpubid.info.classicErc"
+msgstr "Classic ERC"
+
+# Public help for researchers.
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.title"
+msgstr "Advanced use of ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.setting"
+msgstr "Show information on advanced use of ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.settingDescription"
+msgstr "Displays a public information block on accessing formats, languages, versions and metadata through ARK identifiers."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introBefore"
+msgstr "With"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introAfter"
+msgstr ", a single persistent ARK identifier can be used to construct multiple query addresses for different versions, languages, formats and bibliographic information about a publication."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discovery"
+msgstr "Discover available resources"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discoveryText"
+msgstr "Append one of the following inflections to the ARK to discover available resources."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.all"
+msgstr "Resource inventory"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.formats"
+msgstr "Available formats"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.languages"
+msgstr "Available languages"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versions"
+msgstr "Published versions"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representations"
+msgstr "Access representations"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representationsText"
+msgstr "Append the format extension or language code to the ARK."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.pdf"
+msgstr "PDF document"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.xml"
+msgstr "XML document"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.esPdf"
+msgstr "PDF in Spanish"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.enHtml"
+msgstr "HTML in English"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ptPdf"
+msgstr "PDF in Brazilian Portuguese"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newRepresentations"
+msgstr "New galleys added to a publication can be discovered and accessed using the same ARK, by format and language, when available and recognized by the resolver."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newFormats"
+msgstr "New publication formats and files can be discovered and accessed using the same ARK, by format and language, when available and recognized by the resolver."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionTitle"
+msgstr "Access other versions"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionText"
+msgstr "Use the ARK of any public version of a publication to access its other available versions."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.number"
+msgstr "Version number"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.current"
+msgstr "Current version"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.latest"
+msgstr "Highest public version number"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.first"
+msgstr "First available published version"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.previous"
+msgstr "Previous public version"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.next"
+msgstr "Next public version"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.information"
+msgstr "Retrieve bibliographic information"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.info"
+msgstr "Bibliographic information and citation"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.erc"
+msgstr "Plain-text metadata"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ercSupport"
+msgstr "Metadata and maintenance information"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.partof"
+msgstr "Publication to which the resource belongs, where applicable"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combinations"
+msgstr "Combine qualifiers"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineText"
+msgstr "Combine different qualifiers to make more specific requests."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineExample"
+msgstr "This requests the Spanish XML of the current version, even when using the ARK of another version of the same publication, if that representation is available."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalents"
+msgstr "Equivalent forms"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentText"
+msgstr "Use any of the following equivalent forms to make the same request. They can also be combined."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentInflexions"
+msgstr "Inflections"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentLanguages"
+msgstr "Language qualifiers"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentVersions"
+msgstr "Version qualifiers"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentFormats"
+msgstr "Format qualifiers"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.exampleEquivalent"
+msgstr "Both addresses request the Spanish XML of the current version."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.close"
+msgstr "Close"

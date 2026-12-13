@@ -1,0 +1,174 @@
+/* Copyright (c) 2026 Ismael Cáceres-Correa. AGPL-3.0-only. */
+/* Public reading guide. The page behind the native modal is inert. */
+.simpleark-public-help .sa-help-open {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    max-width: 100%;
+    padding: .5em .8em;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: .95em;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: start;
+    text-transform: none;
+    letter-spacing: normal;
+    box-shadow: none;
+    cursor: pointer;
+}
+.simpleark-public-help .sa-help-open svg { flex: 0 0 1em; width: 1em; height: 1em; }
+.simpleark-public-help .sa-help-open:hover { text-decoration: underline; }
+.simpleark-public-help .sa-help-open:focus-visible,
+.sa-help-dialog .sa-help-close:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+html.sa-help-modal-open { overflow: hidden; }
+.sa-help-dialog {
+    box-sizing: border-box;
+    position: fixed;
+    inset: 0;
+    width: 80vw;
+    height: 80vh;
+    height: 80dvh;
+    max-width: none;
+    max-height: none;
+    margin: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: #fff;
+    color: #222;
+    box-shadow: 0 12px 48px rgba(0,0,0,.18);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: start;
+    overflow: hidden;
+    color-scheme: light;
+}
+.sa-help-dialog:not([open]) { display: none; }
+.sa-help-dialog[open] { display: flex; flex-direction: column; }
+.sa-help-dialog::backdrop { background: rgba(0,0,0,.62); }
+.sa-help-dialog .sa-help-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex: 0 0 auto;
+    padding: 1rem clamp(1rem, 4vw, 3rem);
+    border-bottom: 1px solid #dedede;
+    background: #fff;
+}
+.sa-help-dialog .sa-help-title {
+    margin: 0;
+    padding: 0;
+    color: #222;
+    font: inherit;
+    font-size: 1.25em;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: normal;
+    text-transform: none;
+}
+.sa-help-dialog .sa-help-title:focus { outline: none; }
+.sa-help-dialog .sa-help-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .45em;
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: .35em .6em;
+    border: 1px solid #bdbdbd;
+    border-radius: 3px;
+    background: #fff;
+    color: #333;
+    box-shadow: none;
+    font: inherit;
+    font-size: .875em;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-transform: none;
+    cursor: pointer;
+}
+.sa-help-dialog .sa-help-close:hover { background: #f3f3f3; }
+.sa-help-dialog .sa-help-close svg { width: 1em; height: 1em; flex: none; }
+.sa-help-dialog .sa-help-scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+}
+.sa-help-dialog .sa-help-document {
+    box-sizing: border-box;
+    max-width: 58rem;
+    margin-inline: auto;
+    padding: 1.75rem clamp(1rem, 4vw, 3rem) 2.5rem;
+    overflow-wrap: anywhere;
+}
+.sa-help-dialog .sa-help-document p { margin: 0 0 .8em; color: inherit; font: inherit; }
+.sa-help-dialog .sa-help-document .sa-help-intro { margin-bottom: 1.6em; }
+.sa-help-dialog .sa-help-logo {
+    display: inline-block;
+    height: 1.7em;
+    width: auto;
+    max-width: 100%;
+    vertical-align: -.08em;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+.sa-help-dialog .sa-help-document h3,
+.sa-help-dialog .sa-help-document h4 {
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    line-height: 1.4;
+    text-transform: none;
+    letter-spacing: normal;
+    margin: 1.5em 0 .5em;
+    padding: 0;
+}
+.sa-help-dialog .sa-help-document h3 { font-size: 1.125em; }
+.sa-help-dialog .sa-help-document h4 { font-size: 1em; }
+.sa-help-dialog .sa-help-document dl {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 24%) minmax(0, 1fr);
+    gap: .25em 1.2em;
+    margin: .5em 0 1.1em;
+    padding: 0;
+}
+.sa-help-dialog .sa-help-document dt,
+.sa-help-dialog .sa-help-document dd { margin: 0; padding: .22em 0; min-width: 0; font: inherit; }
+.sa-help-dialog .sa-help-document code {
+    display: inline;
+    direction: ltr;
+    unicode-bidi: isolate;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    font-size: .91em;
+    font-weight: 400;
+    color: #222;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+.sa-help-dialog .sa-help-equivalents { margin-top: 1.8em; padding-top: .1em; border-top: 1px solid #dedede; }
+@media (max-width: 600px) {
+    .sa-help-dialog { width: 94vw; height: 90vh; height: 90dvh; font-size: 15px; }
+    .sa-help-dialog .sa-help-header { padding: .75rem 1rem; gap: .5rem; }
+    .sa-help-dialog .sa-help-title { font-size: 1.125em; }
+    .sa-help-dialog .sa-help-document { padding: 1.25rem 1rem 2rem; }
+    .sa-help-dialog .sa-help-document dl { grid-template-columns: minmax(5.5rem, 33%) minmax(0, 1fr); column-gap: .7em; }
+    .sa-help-dialog .sa-help-equivalents dl { display: block; }
+    .sa-help-dialog .sa-help-equivalents dd { margin-bottom: .6em; }
+}

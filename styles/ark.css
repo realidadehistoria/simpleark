@@ -1,0 +1,70 @@
+.simplearkpubid_idlogo {
+  display: inline-block;
+  width: 16px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: text-bottom;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+.simplearkpubid_idlogo--ark {
+  width: var(--simplearkpubid-ark-icon-w, 16px);
+  background-image: var(--simplearkpubid-ark-icon, url('img/ark.png'));
+}
+.simplearkpubid_idlogo--doi {
+  background-image: var(--simplearkpubid-doi-icon, url('img/doi.png'));
+}
+label[for="pub-id::ark"]::before {
+  content: "";
+  display: inline-block;
+  width: var(--simplearkpubid-ark-icon-w, 16px);
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: text-bottom;
+  background: var(--simplearkpubid-ark-icon, url('img/ark.png')) center/contain no-repeat;
+}
+.simplearkpubid_public,
+.simplearkpubid_summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  column-gap: 0.35rem;
+  min-width: 0;
+}
+.simplearkpubid_public {
+  margin-top: 0;
+}
+.obj_preprint_details .main_entry .item.simplearkpubid_public {
+  padding-top: 0;
+}
+.simplearkpubid_public .simplearkpubid_idlogo,
+.simplearkpubid_summary .simplearkpubid_idlogo {
+  flex: 0 0 auto;
+  margin-right: 0;
+}
+.simplearkpubid_public .label,
+.simplearkpubid_public .value {
+  display: inline;
+  margin: 0;
+}
+.obj_preprint_details .main_entry .item.simplearkpubid_public .label {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+.simplearkpubid_public .label,
+.simplearkpubid_summary_label {
+  flex: 0 0 auto;
+  font-weight: 700;
+}
+.simplearkpubid_public .value,
+.simplearkpubid_summary a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.simplearkpubid_summary {
+  margin-top: 0.35rem;
+  font-size: 0.95em;
+}

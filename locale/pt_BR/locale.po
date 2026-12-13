@@ -1,0 +1,627 @@
+# Portuguese (Brazil) translations for Simple ARK (PubID).
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Simple ARK (PubID) project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple ARK (PubID) OPS\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-25 06:48+0000\n"
+"PO-Revision-Date: 2026-11-25 06:48+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: pt_BR\n"
+"Language-Team: pt_BR <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "plugins.pubIds.simplearkpubid.description"
+msgstr "Atribui, gerencia, resolve e exporta identificadores ARK independentes para cada versão de preprint no OPS."
+
+msgid "plugins.pubIds.simplearkpubid.displayName"
+msgstr "Simple ARK (PubID)"
+
+msgid "plugins.pubIds.simplearkpubid.editor.ark"
+msgstr "ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.arkNotUnique"
+msgstr "Este ARK já está registrado em outra publicação do servidor."
+
+msgid "plugins.pubIds.simplearkpubid.editor.assignArk"
+msgstr "Atribuir ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.clearArk"
+msgstr "Limpar ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.invalidArk"
+msgstr "O ARK não possui um formato válido."
+
+msgid "plugins.pubIds.simplearkpubid.editor.manualArkHint"
+msgstr "Insira o identificador completo como ark:NAAN/nome ou ark:/NAAN/nome. Ambas as formas são válidas e a forma inserida será preservada."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingParts"
+msgstr "Faltam dados para gerar o ARK."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingPrefix"
+msgstr "O ARK deve usar o NAAN configurado em {$arkPrefix}."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter"
+msgstr "Próximo valor alfanumérico"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter.invalid"
+msgstr "O contador alfanumérico deve ser um número inteiro maior ou igual a 0."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connect"
+msgstr "Conectar API"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connected"
+msgstr "API conectada"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionFailed"
+msgstr "Não foi possível conectar ao Simple ARK. Verifique o endereço, o token e o NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionRequired"
+msgstr "Conecte ao Simple ARK antes de selecionar a atribuição por API."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.expired"
+msgstr "O token do Simple ARK não é mais válido. Conecte a API novamente com o token vigente."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.inactive"
+msgstr "A conexão API está inativa."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidResponse"
+msgstr "O Simple ARK não retornou uma resposta válida da API. Verifique se o endereço corresponde ao serviço API e não a uma página administrativa."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidUrl"
+msgstr "Informe o endereço HTTPS completo da API do Simple ARK, terminado em /api/index.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.naanMismatch"
+msgstr "O NAAN deste contexto não corresponde ao NAAN configurado no Simple ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.token"
+msgstr "Token do Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.tokenHelp"
+msgstr "Cole o token para estabelecer a conexão. Ele não será exibido novamente."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.url"
+msgstr "Endereço da API do Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.urlHelp"
+msgstr "Informe a URL HTTPS completa da API do servidor Simple ARK, terminando em /api/index.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkInfo"
+msgstr "Para saber mais sobre os identificadores ARK e como obter um NAAN (gratuitamente), acesse https://arks.org"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix"
+msgstr "Prefixo ARK e NAAN"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.description"
+msgstr "Informe a etiqueta ARK e o NAAN no formato atual ark:NAAN ou clássico ark:/NAAN (por exemplo, ark:12345 ou ark:/12345). Para ARK CAICYT, o NAAN é a letra s seguida dos oito caracteres do ISSN sem hífen (por exemplo, s12345678 ou s1234567x). Informe a forma clássica ark:/s12345678 ou ark:/s1234567x, conforme o caso."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.pattern"
+msgstr "Informe uma etiqueta ARK e um NAAN alfanumérico válidos. Para ARK CAICYT, use a forma clássica ark:/s12345678 ou ark:/s1234567x (ISSN sem hífen)."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver"
+msgstr "URL base de resolução global"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.description"
+msgstr "URL base usada nos links públicos. Quando o campo estiver vazio, o módulo usará https://n2t.net/."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.invalid"
+msgstr "Informe uma URL HTTPS válida para o resolvedor, sem parâmetros ou fragmentos."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder"
+msgstr "Shoulder ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder.description"
+msgstr "Opcional. Use uma ou duas letras minúsculas, excluindo l e o, seguidas de um dígito de 1 a 9; por exemplo, a1 ou ab3."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode"
+msgstr "Modo de atribuição de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.api"
+msgstr "Usar API do Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.apiHelp"
+msgstr "É necessário instalar o aplicativo gratuito Simple ARK e configurar o mesmo NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.description"
+msgstr "Escolha geração local, geração pelo Simple ARK ou inserção manual. Os ARKs existentes são preservados."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.invalid"
+msgstr "O modo de atribuição selecionado não é válido."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.manual"
+msgstr "Entrada manual"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.mint"
+msgstr "Gerador de códigos"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.assign"
+msgstr "Atribuir onde faltar"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.assign"
+msgstr "Atribuição concluída: {$versions} versões receberam ARKs; {$skipped} versões com identificadores existentes foram preservadas."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.delete"
+msgstr "Exclusão concluída: {$versions} ARKs removidos."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.reassign"
+msgstr "Reatribuição concluída: {$versions} versões receberam novos ARKs."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.contextError"
+msgstr "Não foi possível identificar uma editora habilitada para esta operação."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.csrfFailed"
+msgstr "A sessão do formulário expirou ou não pôde ser verificada. Feche e abra novamente as configurações do plugin."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete"
+msgstr "Excluir todos"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmMessage"
+msgstr "Todos os ARKs deste servidor, inclusive de versões anteriores, serão excluídos. Continuar?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmTitle"
+msgstr "Confirmar exclusão dos ARKs"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.description"
+msgstr "Atribua ARKs às versões publicadas sem identificador, faça a reatribuição ou exclua os ARKs deste servidor."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.failed"
+msgstr "A operação encontrou um problema e foi totalmente revertida. Todos os ARKs conservaram o estado anterior."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.mintModeRequired"
+msgstr "A atribuição em massa exige o modo de geração local ou de emissão via API."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign"
+msgstr "Reatribuir todos"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmMessage"
+msgstr "Os ARKs das versões publicadas serão substituídos. Esta ação não pode ser desfeita. Continuar?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmTitle"
+msgstr "Confirmar reatribuição dos ARKs"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.requestFailed"
+msgstr "A operação não pôde ser concluída. Nenhuma alteração foi confirmada."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.savedSettings"
+msgstr "Salve antes as alterações de configuração. Cada versão de preprint recebe seu próprio ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.title"
+msgstr "Operações em massa de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.working"
+msgstr "A operação está em andamento. Mantenha esta janela aberta até que o resultado apareça."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.countersDescription"
+msgstr "Estes valores indicam o próximo nome proposto por cada modalidade sequencial. Normalmente são atualizados automaticamente."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.displayInPreprintLists"
+msgstr "Exibir ARK nas listas públicas de preprints"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.downloadBindingsSimpleArk"
+msgstr "Baixar vinculações para Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enableVorArkRelation"
+msgstr "Permitir relacionar preprints por ARK com a versão editada e publicada"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enablePublicationArk"
+msgstr "Habilitar ARK para versões de preprints"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.button"
+msgstr "Baixar TSV"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.description"
+msgstr "Baixe uma tabela TSV com os ARKs atribuídos e as URLs canônicas de cada versão dos preprints. Importe no Simple ARK ou preserve como registro."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.title"
+msgstr "Exportar vinculações para o Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver"
+msgstr "Resolução local de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.description"
+msgstr "Esta rota pública resolve os ARK registrados no servidor OPS atual."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.trailingSlash"
+msgstr "A rota comunicada à ARK Alliance ou ao N2T deve manter a barra / final."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintDescription"
+msgstr "Selecione a estrutura usada para propor novos nomes ARK quando o modo de atribuição for Gerador de códigos."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle"
+msgstr "Estilo de geração"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.alphaSeq5cd"
+msgstr "Alfanumérico sequencial (5 caracteres + dígito de controle)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.invalid"
+msgstr "O estilo de geração selecionado não é válido."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numRand5cd"
+msgstr "Numérico aleatório (5 dígitos + dígito de controle)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numSeq5cd"
+msgstr "Numérico sequencial (5 dígitos + dígito de controle)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintTitle"
+msgstr "Geração automática"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter"
+msgstr "Próximo valor numérico"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter.invalid"
+msgstr "O contador numérico deve ser um número inteiro entre 0 e 99999."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.objects"
+msgstr "Objetos e exibição pública"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.shoulder.pattern"
+msgstr "O shoulder deve conter uma ou duas letras minúsculas, excluindo l e o, e um dígito de 1 a 9."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.advanced"
+msgstr "Opções avançadas"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.basic"
+msgstr "Configuração básica"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.label"
+msgstr "Configurações do Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk"
+msgstr "ARK da versão publicada do artigo"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.description"
+msgstr "Informe o ARK do artigo publicado ou sua URL HTTPS de resolução. Somente o identificador ARK será armazenado."
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.invalid"
+msgstr "Informe um ARK válido ou uma URL HTTPS segura para resolução ARK."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.brand"
+msgstr "Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer"
+msgstr "Resolução local fornecida pelo Simple ARK (PubID)."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.afterLink"
+msgstr ". Código próprio sob GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.beforeLink"
+msgstr "Resolução local fornecida pelo Simple ARK (PubID),"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.message"
+msgstr "Este serviço resolve os ARK das publicações de preprints do servidor {$serverName}. Para resolver um identificador, acrescente-o após a rota exibida."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.title"
+msgstr "Resolvedor local de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.localRoute"
+msgstr "Rota de resolução local"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound"
+msgstr "O ARK solicitado não existe ou não pertence a este servidor."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.badge"
+msgstr "Não encontrado"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.message"
+msgstr "O identificador solicitado não existe ou não pertence a este servidor. Verifique se o ARK está completo e corretamente escrito."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.title"
+msgstr "ARK não encontrado"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.operational"
+msgstr "Operacional"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.serviceStatus"
+msgstr "Estado do serviço"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.message"
+msgstr "O serviço de resolução local de ARK do servidor {$serverName} está operacional."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.routeHelp"
+msgstr "Esta é a rota local para resolver os ARK deste servidor. Ela deve ser comunicada com a barra / final."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.title"
+msgstr "Estado do serviço"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.title"
+msgstr "Informações sobre o recurso"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.pending"
+msgstr "O serviço de metadados bibliográficos ainda não está disponível."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.open"
+msgstr "Consultar o recurso"
+
+msgid "plugins.pubIds.simplearkpubid.citation.prefer"
+msgstr "Utilizar o ARK como identificador preferencial nas referências bibliográficas"
+
+msgid "plugins.pubIds.simplearkpubid.citation.both"
+msgstr "Incluir também o DOI quando estiver disponível"
+
+msgid "plugins.pubIds.simplearkpubid.citation.help"
+msgstr "A segunda opção se aplica apenas quando a primeira está habilitada. Os metadados originais não são alterados."
+
+msgid "plugins.pubIds.simplearkpubid.info.citation"
+msgstr "Como citar"
+
+msgid "plugins.pubIds.simplearkpubid.info.styles"
+msgstr "Estilos bibliográficos"
+
+msgid "plugins.pubIds.simplearkpubid.info.export"
+msgstr "Exportar informações bibliográficas"
+
+msgid "plugins.pubIds.simplearkpubid.info.citationUnavailable"
+msgstr "O mecanismo de citações não está disponível para este recurso. Os metadados estruturados continuam disponíveis."
+
+msgid "plugins.pubIds.simplearkpubid.info.ancestor"
+msgstr "A descrição se refere ao recurso registrado associado à solicitação:"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy"
+msgstr "Política de atribuição de identificadores do NAAN"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.scope"
+msgstr "Informações declaradas pela autoridade de atribuição no registro da ARK Alliance."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.stale"
+msgstr "São exibidas as últimas informações recuperadas; não foi possível atualizar o registro."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.notReported"
+msgstr "O registro não informa uma política de atribuição."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.unavailable"
+msgstr "Não foi possível consultar a política do NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.source"
+msgstr "Consultar o registro da ARK Alliance"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.NR"
+msgstr "Não reatribuição: os identificadores atribuídos não são reutilizados para outros recursos."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.OP"
+msgstr "Identificadores opacos: evita-se incorporar significados reconhecíveis aos nomes atribuídos."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.CC"
+msgstr "Caractere de controle: acrescenta-se um caractere para detectar erros de transcrição."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.LC"
+msgstr "LC: código do registro preservado; significado pendente de confirmação."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.short"
+msgstr "Serão priorizados sufixos de comprimento curto e estável para facilitar seu uso em citações acadêmicas impressas."
+
+msgid "plugins.pubIds.simplearkpubid.info.version"
+msgstr "Versão"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.shoulders"
+msgstr "Ombros"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders"
+msgstr "Ombros por seção"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.description"
+msgstr "Configure o ombro de cada seção. Deixe o campo em branco para cunhar sem ombro. Salvar esta configuração não altera os ARKs existentes."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.empty"
+msgstr "Este servidor de preprints não possui seções."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.invalid"
+msgstr "Verifique os ombros das seções. Eles devem corresponder às seções deste servidor de preprints e respeitar o formato indicado."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.caicyt"
+msgstr "Para ARK-CAICYT, utilize o espaço de nomes que lhe foi atribuído e o modo de atribuição autorizado pelo CAICYT."
+
+msgid "plugins.pubIds.simplearkpubid.editor.uniquenessBusy"
+msgstr "Não foi possível obter o bloqueio de atribuição de ARK. Tente novamente quando a outra operação terminar."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.conflicts"
+msgstr "ARK em conflito neste contexto: {$count}."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.review"
+msgstr "Esses identificadores também estão associados a outros objetos nesta instalação. São exibidos até 20 nomes normalizados. Revise as associações antes de decidir qualquer alteração. Nenhum ARK foi modificado."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.unavailable"
+msgstr "Não foi possível concluir a verificação de conflitos. Consulte o registro de erros do servidor."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.clear"
+msgstr "Não foram detectados ARK compartilhados por objetos distintos que afetem este contexto. A unicidade é verificada em toda a instalação."
+
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.title"
+msgstr "Reconhecimento voluntário"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.question"
+msgstr "Deseja apoiar este trabalho reconhecendo a sua equipe?"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.description"
+msgstr "Ao ativar esta opção, o reconhecimento abaixo será exibido na página de estado do serviço, no resolvedor local e nas páginas de erro de pesquisa:"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.previewLabel"
+msgstr "Prévia do reconhecimento"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.scope"
+msgstr "Em geral, visitantes comuns nunca verão essas páginas. Elas se destinam a quem consulta o estado do serviço ou chega até elas porque a resolução de um código falhou. O reconhecimento é apresentado como texto simples e não contém links externos."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line1"
+msgstr "Resolução local fornecida pelo Simple ARK (PubID). Código próprio sob GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line2"
+msgstr "Sociedad Realidad e Historia."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.opaqueRand7cc"
+msgstr "Alfanumérico aleatório opaco (7 + caractere de controle)"
+
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.title"
+msgstr "Consulta do resolvedor"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.fallback"
+msgstr "A versão solicitada não está publicamente disponível. É apresentada uma versão pública alternativa, não a versão solicitada."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.requested"
+msgstr "Versão solicitada"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.version"
+msgstr "Versão"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.effective"
+msgstr "ARK selecionado"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.versions"
+msgstr "Versões públicas"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.formats"
+msgstr "Representações públicas"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.languages"
+msgstr "Idiomas das representações"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.uiLanguages"
+msgstr "Idiomas da interface"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.partof"
+msgstr "Faz parte de"
+
+msgid "plugins.pubIds.simplearkpubid.info.classicErc"
+msgstr "ERC clássico"
+
+# Public help for researchers.
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.title"
+msgstr "Uso avançado de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.setting"
+msgstr "Exibir informações sobre o uso avançado de ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.settingDescription"
+msgstr "Exibe um bloco informativo público sobre a consulta de formatos, idiomas, versões e metadados por meio de identificadores ARK."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introBefore"
+msgstr "Com"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introAfter"
+msgstr ", a partir de um único identificador persistente ARK, é possível construir múltiplos endereços de consulta para acessar diferentes versões, idiomas, formatos e informações bibliográficas de uma publicação."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discovery"
+msgstr "Descubra os recursos disponíveis"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discoveryText"
+msgstr "Acrescente uma das seguintes inflexões ao ARK para conhecer os recursos disponíveis."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.all"
+msgstr "Inventário de recursos"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.formats"
+msgstr "Formatos disponíveis"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.languages"
+msgstr "Idiomas disponíveis"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versions"
+msgstr "Versões publicadas"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representations"
+msgstr "Consulte representações"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representationsText"
+msgstr "Acrescente a extensão do formato ou o código do idioma ao final do ARK."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.pdf"
+msgstr "Documento PDF"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.xml"
+msgstr "Documento XML"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.esPdf"
+msgstr "PDF em espanhol"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.enHtml"
+msgstr "HTML em inglês"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ptPdf"
+msgstr "PDF em português do Brasil"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newRepresentations"
+msgstr "Novas composições de publicação (galeradas) poderão ser descobertas e acessadas por meio do mesmo ARK, conforme o formato e o idioma, quando estiverem disponíveis e forem reconhecidas pelo resolvedor."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newFormats"
+msgstr "Novos formatos e arquivos de publicação poderão ser descobertos e acessados por meio do mesmo ARK, conforme o formato e o idioma, quando estiverem disponíveis e forem reconhecidos pelo resolvedor."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionTitle"
+msgstr "Consulte outras versões"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionText"
+msgstr "Utilize o ARK de qualquer versão pública de uma publicação para consultar as demais versões disponíveis."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.number"
+msgstr "Número da versão"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.current"
+msgstr "Versão vigente"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.latest"
+msgstr "Maior número de versão pública"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.first"
+msgstr "Primeira versão publicada disponível"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.previous"
+msgstr "Versão pública anterior"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.next"
+msgstr "Versão pública seguinte"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.information"
+msgstr "Obtenha informações bibliográficas"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.info"
+msgstr "Informações bibliográficas e citação"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.erc"
+msgstr "Metadados em texto simples"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ercSupport"
+msgstr "Metadados e informações de manutenção"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.partof"
+msgstr "Publicação da qual o recurso faz parte, quando houver"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combinations"
+msgstr "Combine os qualificadores"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineText"
+msgstr "Combine diferentes qualificadores para realizar consultas mais específicas."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineExample"
+msgstr "Permite consultar o XML em espanhol da versão vigente, mesmo utilizando o ARK de outra versão da mesma publicação, se essa representação estiver disponível."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalents"
+msgstr "Formas equivalentes"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentText"
+msgstr "Utilize qualquer uma das seguintes formas equivalentes para realizar a mesma consulta. Também é possível combiná-las."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentInflexions"
+msgstr "Inflexões"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentLanguages"
+msgstr "Qualificadores de idioma"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentVersions"
+msgstr "Qualificadores de versão"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentFormats"
+msgstr "Qualificadores de formato"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.exampleEquivalent"
+msgstr "Ambos os endereços permitem solicitar o XML em espanhol da versão vigente."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.close"
+msgstr "Fechar"

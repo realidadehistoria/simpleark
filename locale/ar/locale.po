@@ -1,0 +1,627 @@
+# Arabic translations for Simple ARK (PubID).
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the Simple ARK (PubID) project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple ARK (PubID) OPS\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-25 06:48+0000\n"
+"PO-Revision-Date: 2026-11-25 06:48+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ar\n"
+"Language-Team: ar <LL@li.org>\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "plugins.pubIds.simplearkpubid.description"
+msgstr "يعيّن معرّفات ARK مستقلة لكل إصدار من نسخ ما قبل النشر في OPS، ويديرها ويحلّها ويصدّرها."
+
+msgid "plugins.pubIds.simplearkpubid.displayName"
+msgstr "Simple ARK (PubId)"
+
+msgid "plugins.pubIds.simplearkpubid.editor.ark"
+msgstr "ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.arkNotUnique"
+msgstr "معرّف ARK هذا مستخدم بالفعل."
+
+msgid "plugins.pubIds.simplearkpubid.editor.assignArk"
+msgstr "تعيين ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.clearArk"
+msgstr "مسح ARK"
+
+msgid "plugins.pubIds.simplearkpubid.editor.invalidArk"
+msgstr "صيغة ARK غير صالحة."
+
+msgid "plugins.pubIds.simplearkpubid.editor.manualArkHint"
+msgstr "استخدم البنية الحالية ark:NAAN/Name أو التقليدية ark:/NAAN/Name، مثل ark:12345/b2145874 أو ark:/12345/b2145874. سيُحتفظ بالصيغة التي تُدخلها."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingParts"
+msgstr "تنقص بعض البيانات اللازمة لإنشاء ARK وفق النمط المحدد."
+
+msgid "plugins.pubIds.simplearkpubid.editor.missingPrefix"
+msgstr "يجب أن يبدأ ARK ببادئة ARK ورمز NAAN المحددين ({$arkPrefix})."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter"
+msgstr "القيمة التسلسلية التالية (أبجدية رقمية)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.alphaCounter.invalid"
+msgstr "يجب أن يكون العداد الأبجدي الرقمي عددًا صحيحًا أكبر من أو يساوي 0."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connect"
+msgstr "ربط واجهة API"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connected"
+msgstr "واجهة API متصلة"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionFailed"
+msgstr "تعذّر الاتصال بـ Simple ARK. تحقّق من العنوان ورمز الوصول وNAAN."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.connectionRequired"
+msgstr "لاستخدام التعيين عبر واجهة API، اربط أولًا تطبيق Simple ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.expired"
+msgstr "لم يعد رمز الوصول إلى Simple ARK صالحًا. أعد ربط واجهة API باستخدام الرمز الساري."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.inactive"
+msgstr "اتصال واجهة API غير نشط."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidResponse"
+msgstr "لم يُرجع Simple ARK استجابة صالحة من واجهة API. تحقّق من أن العنوان يشير إلى الخدمة وليس إلى صفحة الإدارة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.invalidUrl"
+msgstr "أدخل عنوان HTTPS الكامل لواجهة API الخاصة بـ Simple ARK، على أن ينتهي بـ /api/index.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.naanMismatch"
+msgstr "لا يتطابق NAAN الخاص بهذا السياق مع NAAN المهيأ في Simple ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.token"
+msgstr "رمز الوصول إلى Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.tokenHelp"
+msgstr "ألصق رمز الوصول لإنشاء الاتصال. لن يظهر مرة أخرى بعد ذلك."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.url"
+msgstr "عنوان واجهة API الخاصة بـ Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.api.urlHelp"
+msgstr "انسخ هذا العنوان من قسم «رمز API» في Simple ARK. يجب أن يكون العنوان العام الكامل المنتهي بـ /api/index.php، وليس صفحة token_api.php."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkInfo"
+msgstr "لمعرفة المزيد عن معرّفات ARK أو كيفية الحصول على NAAN مجانًا، يُرجى زيارة https://arks.org"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix"
+msgstr "بادئة ARK + NAAN"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.description"
+msgstr "أدخل بادئة ARK ورمز NAAN بالصيغة الحالية ark:NAAN أو الصيغة التقليدية ark:/NAAN (مثل ark:12345 أو ark:/12345). بالنسبة إلى ARK CAICYT، يتكوّن NAAN من الحرف s متبوعًا بأحرف رقم ISSN الثمانية من دون شرطة (مثل s12345678 أو s1234567x). استخدم الصيغة التقليدية ark:/s12345678 أو ark:/s1234567x حسب الحالة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.pattern"
+msgstr "أدخل بادئة ARK ورمز NAAN أبجديًا رقميًا صالحين. بالنسبة إلى ARK CAICYT، استخدم الصيغة التقليدية ark:/s12345678 أو ark:/s1234567x (ISSN من دون شرطة)."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver"
+msgstr "عنوان URL الأساسي للتحليل العالمي"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.description"
+msgstr "العنوان الأساسي لإنشاء روابط حل المعرّفات. إذا تُرك فارغًا، يُستخدم https://n2t.net/."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkResolver.invalid"
+msgstr "أدخل عنوان HTTPS صالحًا لخدمة الحلّ دون معاملات استعلام أو أجزاء إضافية."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder"
+msgstr "المقطع الفرعي (اختياري)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkShoulder.description"
+msgstr "مقطع فرعي اختياري (مثل «a1») يُضاف قبل الاسم الذي ينشئه النظام."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode"
+msgstr "وضع تعيين ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.api"
+msgstr "استخدام واجهة API الخاصة بـ Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.apiHelp"
+msgstr "يلزم تثبيت تطبيق Simple ARK المجاني وضبط NAAN نفسه فيه."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.description"
+msgstr "اختر التوليد المحلي أو التوليد عبر Simple ARK أو الإدخال اليدوي. تُحفظ المعرّفات الموجودة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.invalid"
+msgstr "وضع التعيين المحدد غير صالح."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.manual"
+msgstr "إدخال يدوي"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.assignmentMode.mint"
+msgstr "مولّد الرموز"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.assign"
+msgstr "التعيين حيث لا يوجد معرّف"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.assign"
+msgstr "اكتمل التعيين: حصل {$versions} إصدارًا على ARK، وحُفظت {$skipped} إصدارات ذات معرّفات سابقة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.delete"
+msgstr "اكتمل الحذف: حُذف {$versions} معرّف ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.completed.reassign"
+msgstr "اكتملت إعادة التعيين: حصل {$versions} إصدارًا على معرّف ARK جديد."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.contextError"
+msgstr "تعذر تحديد دار نشر مفعّلة لهذه العملية."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.csrfFailed"
+msgstr "انتهت جلسة نموذج الإعدادات أو تعذّر التحقق منها. أغلق إعدادات الإضافة وأعد فتحها."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete"
+msgstr "حذف الكل"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmMessage"
+msgstr "ستُحذف جميع معرّفات ARK لهذا الخادم، بما فيها الإصدارات السابقة. هل تريد المتابعة؟"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.delete.confirmTitle"
+msgstr "تأكيد حذف ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.description"
+msgstr "عيّن معرّفات ARK للإصدارات المنشورة التي تفتقر إليها، أو أعد التعيين، أو احذف معرّفات هذا الخادم."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.failed"
+msgstr "حدثت مشكلة أثناء العملية وأُلغيت بالكامل. احتفظت معرّفات ARK بحالتها السابقة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.mintModeRequired"
+msgstr "يتطلب التعيين الجماعي تفعيل التوليد المحلي أو التعيين عبر واجهة API."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign"
+msgstr "إعادة تعيين الكل"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmMessage"
+msgstr "ستُستبدل معرّفات الإصدارات المنشورة. لا يمكن التراجع عن هذه العملية. هل تريد المتابعة؟"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.reassign.confirmTitle"
+msgstr "تأكيد إعادة تعيين ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.requestFailed"
+msgstr "تعذّر إكمال العملية. لم يتم تأكيد أي تغيير."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.savedSettings"
+msgstr "احفظ الإعدادات أولًا. يحصل كل إصدار من نسخة ما قبل النشر على ARK مستقل."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.title"
+msgstr "عمليات ARK الجماعية"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.bulk.working"
+msgstr "العملية قيد التنفيذ. أبقِ هذه النافذة مفتوحة حتى تظهر النتيجة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.countersDescription"
+msgstr "القيم الداخلية للإنشاء التسلسلي. وهي تحدد القيمة التالية التي سيقترحها النظام عند الضغط على «تعيين ARK». لا تحتاج عادةً إلى تعديلها."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.displayInPreprintLists"
+msgstr "إظهار معرّفات ARK في قوائم نسخ ما قبل النشر العامة"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.downloadBindingsSimpleArk"
+msgstr "تنزيل TSV"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enableVorArkRelation"
+msgstr "السماح بربط المسودات الأولية بالنسخ النهائية المنشورة باستخدام ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.enablePublicationArk"
+msgstr "تمكين ARK لإصدارات نسخ ما قبل النشر"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.button"
+msgstr "تنزيل TSV"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.description"
+msgstr "نزّل ملف TSV يضم معرّفات ARK وعناوين URL المعتمدة لكل إصدار من نسخ ما قبل النشر. يمكن استيراده إلى Simple ARK أو حفظه كسجل."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.export.title"
+msgstr "تصدير الروابط إلى Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver"
+msgstr "حلّ معرّفات ARK محليًا"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.description"
+msgstr "العنوان العام لدار النشر هذه لحل معرّفات ARK محليًا. يمكنك إبلاغ ARK Alliance أو N2T بهذا العنوان. تقتصر خدمة الحل على معرّفات دار النشر هذه."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.localResolver.trailingSlash"
+msgstr "إذا كنت تستخدم الحلّ المحلي من هذه الإضافة، فيجب أن ينتهي مسار الحلّ المحلي بشرطة مائلة / حتى تعمل الإحالة العالمية من N2T بصورة صحيحة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintDescription"
+msgstr "اختر صيغة توليد اسم ARK: خمسة أحرف يليها رقم تحقق، أو سبعة أحرف معتمة يليها حرف تحقق أبجدي رقمي."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle"
+msgstr "نمط الإنشاء"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.alphaSeq5cd"
+msgstr "أبجدي رقمي تسلسلي (5 + رقم تحقق)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.invalid"
+msgstr "نمط الإنشاء المحدد غير صالح."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numRand5cd"
+msgstr "رقمي عشوائي (5 + رقم تحقق)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.numSeq5cd"
+msgstr "رقمي تسلسلي (5 + رقم تحقق)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintTitle"
+msgstr "نمط إنشاء المعرّفات"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter"
+msgstr "القيمة التسلسلية التالية (رقمية)"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.numCounter.invalid"
+msgstr "يجب أن يكون العداد الرقمي عددًا صحيحًا بين 0 و99999."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.objects"
+msgstr "الموارد والعرض العام"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.shoulder.pattern"
+msgstr "يجب أن يتكوّن المقطع الفرعي من حرف أو حرفين صغيرين (باستثناء l وo) يليهما رقم من 1 إلى 9 (مثل a1 أو ab3)."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.advanced"
+msgstr "الخيارات المتقدمة"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.basic"
+msgstr "الإعدادات الأساسية"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.label"
+msgstr "إعدادات Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk"
+msgstr "معرّف ARK للنسخة المنشورة من المقالة"
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.description"
+msgstr "أدخل ARK للمقالة المنشورة أو رابط HTTPS الخاص بحلّه. سيُحفظ معرّف ARK فقط."
+
+msgid "plugins.pubIds.simplearkpubid.relation.vorArk.invalid"
+msgstr "أدخل معرّف ARK صالحًا أو رابط HTTPS آمنًا لحلّ ARK."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.brand"
+msgstr "Simple ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer"
+msgstr "خدمة الحلّ المحلي مقدمة من Simple ARK (PubID)."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.afterLink"
+msgstr ". الشيفرة الأصلية بموجب GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.footer.beforeLink"
+msgstr "خدمة الحلّ المحلي مقدمة من Simple ARK (PubID)،"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.message"
+msgstr "تحل هذه الخدمة معرّفات ARK للكتب والفصول التابعة لدار النشر {$journalName}. لحل معرّف، أضف ARK إلى نهاية العنوان المعروض."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.information.title"
+msgstr "محلّل ARK المحلي"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.localRoute"
+msgstr "مسار الحلّ المحلي"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound"
+msgstr "معرّف ARK المطلوب غير موجود أو لا يتبع دار النشر هذه."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.badge"
+msgstr "غير موجود"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.message"
+msgstr "المعرّف المطلوب غير موجود أو لا يتبع دار النشر هذه. تحقق من اكتمال ARK وصحة كتابته."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.notFound.title"
+msgstr "لم يُعثر على ARK"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.operational"
+msgstr "تعمل الخدمة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.serviceStatus"
+msgstr "حالة الخدمة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.message"
+msgstr "خدمة حل معرّفات ARK المحلية لدار النشر {$journalName} قيد التشغيل."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.routeHelp"
+msgstr "هذا هو العنوان المحلي الوحيد لحل معرّفات ARK لدار النشر هذه. يجب تضمين الشرطة المائلة / في نهايته."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.status.title"
+msgstr "حالة الخدمة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.title"
+msgstr "معلومات المورد"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.pending"
+msgstr "خدمة البيانات الوصفية الببليوغرافية غير متاحة بعد."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.resourceInfo.open"
+msgstr "عرض المورد"
+
+msgid "plugins.pubIds.simplearkpubid.citation.prefer"
+msgstr "تفضيل معرّف ARK في المراجع الببليوغرافية"
+
+msgid "plugins.pubIds.simplearkpubid.citation.both"
+msgstr "إدراج معرّف DOI أيضًا عند توفره"
+
+msgid "plugins.pubIds.simplearkpubid.citation.help"
+msgstr "يُطبّق الخيار الثاني فقط عند تفعيل الخيار الأول. لا تُعدّل البيانات الوصفية الأصلية."
+
+msgid "plugins.pubIds.simplearkpubid.info.citation"
+msgstr "كيفية الاستشهاد"
+
+msgid "plugins.pubIds.simplearkpubid.info.styles"
+msgstr "أنماط الاستشهاد"
+
+msgid "plugins.pubIds.simplearkpubid.info.export"
+msgstr "تصدير المعلومات الببليوغرافية"
+
+msgid "plugins.pubIds.simplearkpubid.info.citationUnavailable"
+msgstr "محرك الاستشهاد غير متاح لهذا المورد. تظل البيانات الوصفية المنظمة متاحة."
+
+msgid "plugins.pubIds.simplearkpubid.info.ancestor"
+msgstr "يشير الوصف إلى المورد المسجّل المرتبط بالطلب:"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy"
+msgstr "سياسة تخصيص المعرّفات الخاصة بـ NAAN"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.scope"
+msgstr "المعلومات التي أعلنتها سلطة تخصيص المعرّفات في سجل ARK Alliance."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.stale"
+msgstr "تُعرض آخر معلومات مسترجعة؛ تعذّر تحديث السجل."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.notReported"
+msgstr "لا يبيّن السجل سياسة تخصيص."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.unavailable"
+msgstr "تعذّر استرجاع سياسة NAAN."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.source"
+msgstr "عرض سجل ARK Alliance"
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.NR"
+msgstr "عدم إعادة التخصيص: لا تُعاد استخدام المعرّفات المخصصة لموارد أخرى."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.OP"
+msgstr "معرّفات مبهمة: يُتجنّب تضمين معانٍ واضحة في الأسماء المخصصة."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.CC"
+msgstr "رمز تحقق: يُضاف رمز لاكتشاف أخطاء النسخ."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.LC"
+msgstr "LC: تم الاحتفاظ برمز السجل؛ معناه قيد التحقق."
+
+msgid "plugins.pubIds.simplearkpubid.info.policy.short"
+msgstr "ستُعطى الأولوية للواحق قصيرة وثابتة الطول لتسهيل استخدامها في الاستشهادات الأكاديمية المطبوعة."
+
+msgid "plugins.pubIds.simplearkpubid.info.version"
+msgstr "الإصدار"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.tabs.shoulders"
+msgstr "الأكتاف"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders"
+msgstr "الأكتاف حسب القسم"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.description"
+msgstr "اضبط كتفًا لكل قسم. اترك الحقل فارغًا لسكّ معرّف دون كتف. لا يؤدي حفظ هذه الإعدادات إلى تعديل معرّفات ARK الحالية."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.empty"
+msgstr "لا توجد أقسام في خادم المطبوعات الأولية هذا."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.sectionShoulders.invalid"
+msgstr "تحقق من أكتاف الأقسام. يجب أن تتوافق مع أقسام خادم المطبوعات الأولية هذا وأن تتبع الصيغة المحددة."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.arkPrefix.caicyt"
+msgstr "بالنسبة إلى ARK-CAICYT، استخدم نطاق الأسماء المخصص لك وطريقة الإسناد التي يسمح بها CAICYT."
+
+msgid "plugins.pubIds.simplearkpubid.editor.uniquenessBusy"
+msgstr "تعذر الحصول على قفل تعيين معرّفات ARK. يرجى إعادة المحاولة بعد انتهاء العملية الأخرى."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.conflicts"
+msgstr "معرّفات ARK المتعارضة في هذا السياق: {$count}."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.review"
+msgstr "ترتبط هذه المعرّفات أيضًا بعناصر أخرى في هذا التثبيت. يُعرض ما يصل إلى 20 اسمًا موحدًا. راجع الارتباطات قبل اتخاذ قرار بشأن أي تغيير. لم يُعدّل أي معرّف ARK."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.unavailable"
+msgstr "تعذر إكمال التحقق من التعارضات. راجع سجل أخطاء الخادم."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.uniqueness.clear"
+msgstr "لم تُكتشف معرّفات ARK مشتركة بين عناصر مختلفة تؤثر في هذا السياق. يُتحقق من التفرد على مستوى التثبيت بأكمله."
+
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.title"
+msgstr "إقرار اختياري بالفضل"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.question"
+msgstr "هل ترغب في دعم هذا العمل بالإشارة إلى الفريق الذي طوّره؟"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.description"
+msgstr "إذا فعّلت هذا الخيار، فسيظهر الإقرار التالي في صفحة حالة الخدمة ومحلّل المعرّفات المحلي وصفحات أخطاء البحث:"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.previewLabel"
+msgstr "معاينة الإقرار"
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.resolverCredit.scope"
+msgstr "لن يرى الزائر العادي هذه الصفحات في الغالب. فهي مخصصة لمن يتحقق من حالة الخدمة أو يصل إليها بسبب تعذّر حلّ أحد المعرّفات. يظهر الإقرار كنص عادي ولا يتضمن روابط خارجية."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line1"
+msgstr "Simple ARK (PubID). GNU AGPL v3."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.credit.line2"
+msgstr "Sociedad Realidad e Historia."
+
+msgid "plugins.pubIds.simplearkpubid.manager.settings.mintStyle.opaqueRand7cc"
+msgstr "أبجدي رقمي عشوائي معتم (7 + حرف تحقق)"
+
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.title"
+msgstr "استعلام المحلّل"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.fallback"
+msgstr "النسخة المطلوبة غير متاحة للعموم. تُعرض نسخة عامة بديلة، وليست النسخة المطلوبة."
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.requested"
+msgstr "النسخة المطلوبة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.version"
+msgstr "النسخة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.effective"
+msgstr "معرّف ARK المحدد"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.versions"
+msgstr "النسخ العامة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.formats"
+msgstr "التمثيلات العامة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.languages"
+msgstr "لغات التمثيلات"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.uiLanguages"
+msgstr "لغات الواجهة"
+
+msgid "plugins.pubIds.simplearkpubid.resolver.query.partof"
+msgstr "جزء من"
+
+msgid "plugins.pubIds.simplearkpubid.info.classicErc"
+msgstr "ERC التقليدي"
+
+# Public help for researchers.
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.title"
+msgstr "الاستخدام المتقدم لمعرّفات ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.setting"
+msgstr "عرض معلومات عن الاستخدام المتقدم لمعرّفات ARK"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.settingDescription"
+msgstr "يعرض قسمًا معلوماتيًا عامًا حول الوصول إلى الصيغ واللغات والإصدارات والبيانات الوصفية باستخدام معرّفات ARK."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introBefore"
+msgstr "باستخدام"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.introAfter"
+msgstr "، يمكن انطلاقًا من معرّف دائم واحد من نوع ARK إنشاء عناوين متعددة للاستعلام والوصول إلى مختلف إصدارات المنشور ولغاته وصيغه ومعلوماته الببليوغرافية."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discovery"
+msgstr "اكتشف الموارد المتاحة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.discoveryText"
+msgstr "أضف إحدى صيغ الاستعلام التالية إلى معرّف ARK للتعرّف إلى الموارد المتاحة."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.all"
+msgstr "قائمة الموارد"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.formats"
+msgstr "الصيغ المتاحة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.languages"
+msgstr "اللغات المتاحة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versions"
+msgstr "الإصدارات المنشورة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representations"
+msgstr "استعرض التمثيلات"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.representationsText"
+msgstr "أضف امتداد الصيغة أو رمز اللغة في نهاية معرّف ARK."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.pdf"
+msgstr "مستند PDF"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.xml"
+msgstr "مستند XML"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.esPdf"
+msgstr "PDF بالإسبانية"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.enHtml"
+msgstr "HTML بالإنجليزية"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ptPdf"
+msgstr "PDF بالبرتغالية البرازيلية"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newRepresentations"
+msgstr "يمكن اكتشاف ملفات النشر الجديدة المضافة إلى المنشور والوصول إليها باستخدام معرّف ARK نفسه وفقًا لصيغتها ولغتها، عندما تكون متاحة ويتعرّف إليها نظام حلّ المعرّفات."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.newFormats"
+msgstr "يمكن اكتشاف صيغ النشر وملفاته الجديدة والوصول إليها باستخدام معرّف ARK نفسه وفقًا لصيغتها ولغتها، عندما تكون متاحة ويتعرّف إليها نظام حلّ المعرّفات."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionTitle"
+msgstr "استعرض الإصدارات الأخرى"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.versionText"
+msgstr "استخدم معرّف ARK الخاص بأي إصدار متاح للعموم من المنشور للوصول إلى إصداراته الأخرى المتاحة."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.number"
+msgstr "رقم الإصدار"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.current"
+msgstr "الإصدار الحالي"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.latest"
+msgstr "أعلى رقم إصدار متاح للعموم"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.first"
+msgstr "أول إصدار منشور متاح"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.previous"
+msgstr "الإصدار السابق المتاح للعموم"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.next"
+msgstr "الإصدار التالي المتاح للعموم"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.information"
+msgstr "احصل على المعلومات الببليوغرافية"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.info"
+msgstr "المعلومات الببليوغرافية والاستشهاد المرجعي"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.erc"
+msgstr "البيانات الوصفية بنص بسيط"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.ercSupport"
+msgstr "البيانات الوصفية ومعلومات الصيانة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.partof"
+msgstr "المنشور الذي ينتمي إليه المورد، إن وجد"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combinations"
+msgstr "ادمج المحدّدات"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineText"
+msgstr "ادمج محدّدات مختلفة لإجراء استعلامات أكثر تحديدًا."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.combineExample"
+msgstr "يتيح طلب ملف XML بالإسبانية للإصدار الحالي، حتى عند استخدام معرّف ARK لإصدار آخر من المنشور نفسه، إذا كان هذا التمثيل متاحًا."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalents"
+msgstr "صيغ مكافئة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentText"
+msgstr "استخدم أيًا من الصيغ المكافئة التالية لإجراء الاستعلام نفسه. ويمكن أيضًا دمجها."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentInflexions"
+msgstr "صيغ الاستعلام"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentLanguages"
+msgstr "محدّدات اللغة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentVersions"
+msgstr "محدّدات الإصدار"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.equivalentFormats"
+msgstr "محدّدات الصيغة"
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.exampleEquivalent"
+msgstr "يتيح كلا العنوانين طلب ملف XML بالإسبانية للإصدار الحالي."
+
+msgid "plugins.pubIds.simplearkpubid.publicHelp.close"
+msgstr "إغلاق"
