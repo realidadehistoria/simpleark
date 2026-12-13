@@ -274,6 +274,6 @@ Las condiciones de distribución y reutilización se establecen en las licencias
 
 - ARK Alliance: https://arks.org/
 - Name-to-Thing Resolver (N2T): https://n2t.net/
-- ARK-CAICYT: https://ark.caicyt.gov.ar/
+- ARK-CAICYT: https://id.caicyt.gov.ar/index.php/
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
