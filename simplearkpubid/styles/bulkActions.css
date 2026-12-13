@@ -1,0 +1,47 @@
+/* The settings modal and its controls use the standard PKP button styles. */
+.simplearkpubid_bulk_actions { margin-top: 1.5em; }
+.simplearkpubid_bulk_buttons,
+.simplearkpubid_confirm_buttons { display: flex; flex-wrap: wrap; gap: 0.65em; margin-top: 1em; }
+.simplearkpubid_bulk_status { margin-top: 1em; }
+.simplearkpubid_bulk_status[hidden],
+.simplearkpubid_confirm_overlay[hidden] { display: none !important; }
+.simplearkpubid_confirm_overlay {
+  position: fixed;
+  z-index: 10050;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+  background: rgba(0, 0, 0, 0.45);
+}
+.simplearkpubid_confirm_dialog {
+  width: min(34em, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  padding: 1.5em;
+  background: #fff;
+  border-radius: 4px;
+}
+.simplearkpubid_confirm_dialog h4 { margin-top: 0; }
+.simplearkpubid_confirm_buttons { justify-content: flex-end; }
+@media (max-width: 600px) {
+  .simplearkpubid_bulk_buttons,
+  .simplearkpubid_confirm_buttons { flex-direction: column; }
+}
+
+/* Optional resolver acknowledgement preview in settings. */
+.simplearkpubid_credit_preview{
+  margin: 0.75em 0;
+  padding: 0.8em 1em;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f7f7f7;
+  color: #555;
+  font-size: 0.9em;
+  text-align: center;
+}
+.simplearkpubid_credit_preview div + div{
+  margin-top: 0.25em;
+}
+
