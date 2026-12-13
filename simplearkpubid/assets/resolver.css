@@ -1,0 +1,155 @@
+.sa-resolver {
+	--sa-bg: #f8fafc;
+	--sa-card: #ffffff;
+	--sa-border: #e2e8f0;
+	--sa-text: #1f2937;
+	--sa-muted: #6b7280;
+	--sa-mint-dark: #03a991;
+	--sa-ok: #53b17f;
+	--sa-error: #ef4444;
+	color: var(--sa-text);
+	font-size: 16px;
+	line-height: 1.55;
+}
+
+.sa-resolver,
+.sa-resolver * {
+	box-sizing: border-box;
+}
+
+.sa-resolver .sa-shell {
+	width: min(920px, 100%);
+	margin: 36px auto 28px;
+	padding: 28px;
+	background: var(--sa-bg);
+	border-radius: 14px;
+}
+
+.sa-resolver .sa-brand {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 18px;
+	margin-bottom: 28px;
+}
+
+.sa-resolver .sa-logo {
+	display: block;
+	width: min(250px, 78vw);
+	height: auto;
+}
+
+.sa-resolver .sa-card {
+	margin-bottom: 24px;
+	padding: 28px;
+	background: var(--sa-card);
+	border: 1px solid var(--sa-border);
+	border-radius: 12px;
+	box-shadow: 0 10px 30px rgba(31, 41, 55, .05);
+}
+
+.sa-resolver .sa-card h1,
+.sa-resolver .sa-card h2 {
+	margin: 0 0 12px;
+	line-height: 1.2;
+}
+
+.sa-resolver .sa-card h1 { font-size: clamp(1.65rem, 4vw, 2rem); }
+.sa-resolver .sa-card h2 { font-size: 1.3rem; }
+.sa-resolver .sa-card p { margin: 12px 0; }
+.sa-resolver .sa-centered { padding-block: 44px; text-align: center; }
+
+.sa-resolver .sa-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 14px;
+	border-radius: 999px;
+	font-weight: 700;
+}
+
+.sa-resolver .sa-pill--ok {
+	color: #175c3b;
+	background: #eef6f1;
+	border: 1px solid rgba(83, 177, 127, .35);
+}
+
+.sa-resolver .sa-pill--error {
+	color: #7f1d1d;
+	background: rgba(239, 68, 68, .08);
+	border: 1px solid rgba(239, 68, 68, .35);
+}
+
+.sa-resolver .sa-dot {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background: currentColor;
+	box-shadow: 0 0 0 4px rgba(83, 177, 127, .15);
+}
+
+.sa-resolver .sa-pill--error .sa-dot {
+	box-shadow: 0 0 0 4px rgba(239, 68, 68, .15);
+}
+
+.sa-resolver .sa-endpoint,
+.sa-resolver .sa-ark {
+	display: block;
+	max-width: 100%;
+	margin: 18px 0;
+	padding: 13px 15px;
+	overflow-wrap: anywhere;
+	background: #111827;
+	color: #fff;
+	border-radius: 7px;
+	font: 14px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+	text-align: left;
+}
+
+.sa-resolver .sa-ark {
+	display: inline-block;
+	width: auto;
+	margin-inline: auto;
+}
+
+.sa-resolver .sa-link {
+	color: var(--sa-mint-dark);
+	font-weight: 600;
+}
+
+.sa-resolver .sa-link:hover,
+.sa-resolver .sa-link:focus {
+	color: #087b6b;
+}
+
+.sa-resolver .sa-footer {
+	padding: 20px 16px;
+	border-top: 1px solid var(--sa-border);
+	color: var(--sa-muted);
+	font-size: 12px;
+	text-align: center;
+}
+
+.sa-resolver .sa-footer div + div {
+	margin-top: 3px;
+}
+
+@media (max-width: 560px) {
+	.sa-resolver .sa-shell {
+		margin-top: 24px;
+		padding: 18px;
+	}
+	.sa-resolver .sa-card { padding: 22px 18px; }
+	.sa-resolver .sa-centered { padding-block: 32px; }
+}
+
+/* Public bibliographic information. Copyright (c) 2026 Ismael Cáceres-Correa. Affiliation: Realidad e Historia. GPL-2.0-only. */
+.sa-info { overflow-wrap: anywhere; }
+.sa-info .sa-info-title { font-size: 1.3rem; font-weight: 600; }
+.sa-info-links { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1rem 0; }
+.sa-info-links a { border: 1px solid var(--sa-border); border-radius: 6px; padding: .35rem .65rem; text-decoration: none; }
+.sa-info-links a[aria-current="page"] { font-weight: 700; border-color: var(--sa-mint-dark); }
+.sa-info-citation { border: 1px solid var(--sa-border); border-radius: 8px; padding: 1rem; margin-block: 1rem; }
+.sa-policy dt { font-weight: 600; margin-top: .75rem; }
+.sa-policy dd { margin: .15rem 0 .5rem; }
