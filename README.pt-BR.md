@@ -37,7 +37,7 @@ As seguintes distribuições foram desenvolvidas e validadas funcionalmente em i
 | OJS 3.2.x | 1.0.0.2 | 3.2.1-5 | 7.4 | Não |
 | OJS 3.1.x | 1.0.0.1 | 3.1.2-4 | 7.4 | Sim |
 | OJS 3.0.x | 1.0.0.0 | 3.0.2 | 5.6 | Sim |
-| OJS 2.x | 0.1.0.0 | 2.4.8-5 | 5.6 | Sim |
+| OJS 2.4.x | 0.1.0.0 | 2.4.8-5 | 5.6 | Sim |
 
 **Data de consolidação:** 12 de dezembro de 2026.
 
