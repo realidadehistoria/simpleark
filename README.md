@@ -5,7 +5,7 @@
 | Módulo / Module / Módulo | Español | English | Português |
 |---|---|---|---|
 | Simple ARK (PubID) | [README](simplearkpubid/README.md) | [README](simplearkpubid/README.en.md) | [README](simplearkpubid/README.pt-BR.md) |
-| Simple ARK Route Bridge | [README](simplearkroutebridge/README.md) | [README](simplearkroutebridge/README.en.md) | [README](simplearkroutebridge/README.pt-BR.md) |
+| Simple ARK (PubID enrutador) | [README](simplearkroutebridge/README.md) | [README](simplearkroutebridge/README.en.md) | [README](simplearkroutebridge/README.pt-BR.md) |
 
 [Release 0.1.0.0](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-2-v0.1.0.0)
 
