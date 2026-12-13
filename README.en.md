@@ -29,8 +29,8 @@ The following distributions were developed and functionally validated on working
 | Platform | Simple ARK (PubID) version | Tested versions | PHP | Route Bridge required |
 |---|---|---|---|---|
 | OJS 3.5.x | 2.0.0.0 | 3.5.0-5, 3.5.0-6 and 3.5.0-7 | 8.4 | No |
-| OMP 3.5.x | 2.0.0.0 | 3.5.0-6 | 8.4 | No |
-| OPS 3.5.x | 2.0.0.0 | 3.5.0-6 | 8.4 | No |
+| OMP 3.5.x | 2.0.0.0 | 3.5.0-5, 3.5.0-6 y 3.5.0-7 | 8.4 | No |
+| OPS 3.5.x | 2.0.0.0 | 3.5.0-5 y 3.5.0-6 | 8.4 | No |
 | OJS 3.4.x | 1.1.0.0 | 3.4.0-10 | 8.4 | No |
 | OJS 3.3.x | 1.0.0.3 | 3.3.0-15 | 7.4 | No |
 | OJS 3.3.x | 1.0.0.3 | 3.3.0-22 | 8.4 | No |
