@@ -278,6 +278,17 @@ As condições de distribuição e reutilização são estabelecidas nas licenç
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
 
+
+## Nota de esclarecimento sobre a numeração das versões do plugin para OJS
+
+Todas as versões do plugin para OJS oferecem as mesmas capacidades tecnológicas e funcionalidades, tanto para a gestão dos identificadores quanto para seu uso público. A numeração atribuída a cada versão do plugin não corresponde a diferentes etapas de desenvolvimento nem representa diferenças em seu grau de maturidade tecnológica, uma vez que todas essas versões foram lançadas simultaneamente.
+
+A numeração, compreendida entre as versões 0.1.0.0 e 2.0.0.0, decorre exclusivamente de uma decisão técnica destinada a garantir que as revistas científicas possam atualizar o plugin diretamente pela interface de usuário do OJS ao migrarem para uma versão mais recente da plataforma, evitando que o sistema rejeite a atualização do plugin em razão de sua numeração.
+
+Consequentemente, uma versão com numeração inferior não implica capacidades reduzidas, funcionalidades limitadas ou um estágio de desenvolvimento menos avançado. Todas essas distribuições são funcionalmente equivalentes e diferem apenas pelas adaptações técnicas necessárias para garantir a compatibilidade com as respectivas versões do OJS.
+
+As versões com numeração superior a 2.0.0.0, por sua vez, corresponderão a etapas posteriores do desenvolvimento tecnológico do plugin e, portanto, poderão incorporar melhorias, novas funcionalidades ou ampliações de suas capacidades.
+
 ## Declaração de transparência sobre o uso de inteligência artificial generativa
 
 O Simple ARK é um projeto concebido e dirigido por Ismael Cáceres-Correa, professor de História e Geografia, licenciado em Educação, que também atua na gestão editorial de revistas científicas e cuja formação profissional não pertence à área da engenharia da computação. Considera-se importante declarar essa condição por razões de honestidade e transparência, mas também para demonstrar que é possível desenvolver projetos tecnológicos independentes aproveitando as possibilidades oferecidas pelas tecnologias de nosso tempo.
