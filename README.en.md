@@ -278,6 +278,16 @@ Distribution and reuse conditions are specified in the licenses accompanying eac
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
 
+## Clarification on OJS plugin version numbering
+
+All versions of the OJS plugin offer the same technological capabilities and functionalities, both for identifier management and public use. The version numbers assigned to the plugin do not reflect different stages of development or levels of technological maturity, as all these versions were released simultaneously.
+
+The numbering scheme, ranging from version 0.1.0.0 to 2.0.0.0, is based exclusively on a technical decision intended to ensure that scholarly journals can update the plugin directly through the OJS user interface when upgrading to a newer version of the platform, thereby preventing the system from rejecting the plugin update due to its version number.
+
+Consequently, a lower version number does not imply reduced capabilities, limited functionality, or a less advanced stage of development. All these distributions are functionally equivalent and differ only in the technical adaptations required to ensure compatibility with their respective OJS versions.
+
+Versions numbered higher than 2.0.0.0, however, will represent subsequent stages in the technological development of the plugin and may therefore incorporate improvements, new features, or expanded capabilities.
+
 ## Transparency Statement on the Use of Generative Artificial Intelligence
 
 Simple ARK is a project conceived and directed by Ismael Cáceres-Correa, a History and Geography teacher with a degree in Education who also works in the editorial management of scholarly journals and whose professional training is outside the field of computer engineering. This disclosure is considered important for reasons of honesty and transparency, but also to demonstrate that independent technology projects can be undertaken by drawing on the technological opportunities available today.
