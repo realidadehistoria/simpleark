@@ -1,4 +1,9 @@
-# Simple ARK
+<p align="center">
+  <img src="./logo-dark.svg" alt="Simple ARK" width="450">
+</p>
+
+
+
 
 [![Español](https://img.shields.io/badge/Espa%C3%B1ol-57606a?style=for-the-badge)](./README.md) [![English](https://img.shields.io/badge/English-57606a?style=for-the-badge)](./README.en.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs%20do%20Brasil-0969da?style=for-the-badge)](./README.pt-BR.md)
 
