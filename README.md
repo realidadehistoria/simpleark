@@ -278,7 +278,15 @@ Las condiciones de distribución y reutilización se establecen en las licencias
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
 
+**Nota aclaratoria sobre la numeración de las versiones del plugin para OJS**
 
+Todas las versiones del plugin para OJS ofrecen las mismas capacidades tecnológicas y funcionalidades, tanto para la gestión de los identificadores como para su uso público. La numeración asignada a cada versión del plugin no responde a distintas etapas de desarrollo ni representa diferencias en su grado de madurez tecnológica, puesto que todas fueron liberadas simultáneamente.
+
+La numeración, comprendida entre las versiones 0.1.0.0 y 2.0.0.0, responde exclusivamente a una decisión técnica destinada a garantizar que las revistas científicas puedan actualizar el plugin directamente desde la interfaz de usuario de OJS cuando migren a una versión más reciente de esta plataforma, evitando que el sistema rechace la actualización debido a la numeración del plugin.
+
+Por consiguiente, una versión con una numeración inferior no implica menores capacidades, funcionalidades limitadas ni un desarrollo menos avanzado. Todas estas distribuciones son funcionalmente equivalentes y se diferencian únicamente por las adaptaciones técnicas necesarias para garantizar su compatibilidad con las respectivas versiones de OJS.
+
+Las versiones cuya numeración sea superior a 2.0.0.0 sí corresponderán a etapas posteriores de desarrollo tecnológico del plugin y, por tanto, podrán incorporar mejoras, nuevas funcionalidades o ampliaciones de sus capacidades.
 
 ## Declaración de transparencia sobre el uso de inteligencia artificial generativa
 
