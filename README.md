@@ -50,6 +50,45 @@ Las siguientes distribuciones fueron desarrolladas y validadas funcionalmente en
 
 Las versiones indicadas corresponden a los entornos efectivos de validación. Otras combinaciones de versiones de PKP y PHP requieren pruebas adicionales.
 
+## Código fuente, versiones y descargas
+
+Cada distribución dispone de su propia rama de código fuente, documentación README, página de publicación (Release) y paquete descargable. Seleccione la distribución correspondiente a su plataforma y versión.
+
+| Plataforma | Versión | Código fuente | Release | Descarga directa |
+|---|---|---|---|---|
+| OJS 3.5.x | 2.0.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.5) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.5-v2.0.0.0) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.5-v2.0.0.0/ojs-3.5-simplearkpubid.tar.gz) |
+| OMP 3.5.x | 2.0.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/omp-3.5) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/omp-3.5-v2.0.0.0) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/omp-3.5-v2.0.0.0/omp-3.5-simplearkpubid.tar.gz) |
+| OPS 3.5.x | 2.0.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ops-3.5) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ops-3.5-v2.0.0.0) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/ops-3.5-v2.0.0.0/ops-3.5-simplearkpubid.tar.gz) |
+| Simple ARK PHP (aplicativo autónomo) | 2.0.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/simpleark-php) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/simpleark-php-v2.0.0.0) | [ZIP](https://github.com/realidadehistoria/simpleark/releases/download/simpleark-php-v2.0.0.0/simpleark-2.0.0.0.zip) |
+| OJS 3.4.x | 1.1.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.4) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.4-v1.1.0.0) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.4-v1.1.0.0/ojs-3.4-simplearkpubid.tar.gz) |
+| OJS 3.3.x | 1.0.0.3 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.3) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.3-v1.0.0.3) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.3-v1.0.0.3/ojs-3.3-simplearkpubid.tar.gz) |
+| OJS 3.2.x | 1.0.0.2 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.2) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.2-v1.0.0.2) | [TAR.GZ](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.2-v1.0.0.2/ojs-3.2-simplearkpubid.tar.gz) |
+| OJS 3.1.x | 1.0.0.1 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.1) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.1-v1.0.0.1) | [ZIP](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.1-v1.0.0.1/simpleark-ojs-3.1-v1.0.0.1.zip) |
+| OJS 3.0.x | 1.0.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-3.0) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-3.0-v1.0.0.0) | [ZIP](https://github.com/realidadehistoria/simpleark/releases/download/ojs-3.0-v1.0.0.0/simpleark-ojs-3.0-v1.0.0.0.zip) |
+| OJS 2.4.x | 0.1.0.0 | [Código fuente](https://github.com/realidadehistoria/simpleark/tree/ojs-2.4) | [Release](https://github.com/realidadehistoria/simpleark/releases/tag/ojs-2-v0.1.0.0) | [ZIP](https://github.com/realidadehistoria/simpleark/releases/download/ojs-2-v0.1.0.0/simpleark-ojs-2-v0.1.0.0.zip) |
+
+**Todas las versiones publicadas en GitHub:** https://github.com/realidadehistoria/simpleark/releases
+
+### Distribución y preservación a través de Zenodo
+
+Todos los paquetes de las versiones publicadas, incluidos sus códigos fuente, también se distribuyen a través de Zenodo para facilitar el acceso, la citación académica y la preservación del software a largo plazo.
+
+| Idioma | DOI |
+|---|---|
+| English | [10.5281/zenodo.25144672](https://doi.org/10.5281/zenodo.25144672) |
+| Español | [10.5281/zenodo.25144680](https://doi.org/10.5281/zenodo.25144680) |
+| Português | [10.5281/zenodo.25144633](https://doi.org/10.5281/zenodo.25144633) |
+
+## Nota aclaratoria sobre la numeración de las versiones del plugin para OJS
+
+Todas las versiones del plugin para OJS ofrecen las mismas capacidades tecnológicas y funcionalidades, tanto para la gestión de los identificadores como para su uso público. La numeración asignada a cada versión del plugin no responde a distintas etapas de desarrollo ni representa diferencias en su grado de madurez tecnológica, puesto que todas fueron liberadas simultáneamente.
+
+La numeración, comprendida entre las versiones 0.1.0.0 y 2.0.0.0, responde exclusivamente a una decisión técnica destinada a garantizar que las revistas científicas puedan actualizar el plugin directamente desde la interfaz de usuario de OJS cuando migren a una versión más reciente de esta plataforma, evitando que el sistema rechace la actualización debido a la numeración del plugin.
+
+Por consiguiente, una versión con una numeración inferior no implica menores capacidades, funcionalidades limitadas ni un desarrollo menos avanzado. Todas estas distribuciones son funcionalmente equivalentes y se diferencian únicamente por las adaptaciones técnicas necesarias para garantizar su compatibilidad con las respectivas versiones de OJS.
+
+Las versiones cuya numeración sea superior a 2.0.0.0 sí corresponderán a etapas posteriores de desarrollo tecnológico del plugin y, por tanto, podrán incorporar mejoras, nuevas funcionalidades o ampliaciones de sus capacidades.
+
 ## Características técnicas
 
 ### Acuñación y administración
@@ -277,16 +316,6 @@ Las condiciones de distribución y reutilización se establecen en las licencias
 - ARK-CAICYT: https://id.caicyt.gov.ar/index.php/
 - Public Knowledge Project: https://pkp.sfu.ca/
 - Citation Style Language: https://citationstyles.org/
-
-## Nota aclaratoria sobre la numeración de las versiones del plugin para OJS
-
-Todas las versiones del plugin para OJS ofrecen las mismas capacidades tecnológicas y funcionalidades, tanto para la gestión de los identificadores como para su uso público. La numeración asignada a cada versión del plugin no responde a distintas etapas de desarrollo ni representa diferencias en su grado de madurez tecnológica, puesto que todas fueron liberadas simultáneamente.
-
-La numeración, comprendida entre las versiones 0.1.0.0 y 2.0.0.0, responde exclusivamente a una decisión técnica destinada a garantizar que las revistas científicas puedan actualizar el plugin directamente desde la interfaz de usuario de OJS cuando migren a una versión más reciente de esta plataforma, evitando que el sistema rechace la actualización debido a la numeración del plugin.
-
-Por consiguiente, una versión con una numeración inferior no implica menores capacidades, funcionalidades limitadas ni un desarrollo menos avanzado. Todas estas distribuciones son funcionalmente equivalentes y se diferencian únicamente por las adaptaciones técnicas necesarias para garantizar su compatibilidad con las respectivas versiones de OJS.
-
-Las versiones cuya numeración sea superior a 2.0.0.0 sí corresponderán a etapas posteriores de desarrollo tecnológico del plugin y, por tanto, podrán incorporar mejoras, nuevas funcionalidades o ampliaciones de sus capacidades.
 
 ## Declaración de transparencia sobre el uso de inteligencia artificial generativa
 
