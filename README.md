@@ -79,9 +79,17 @@ Todos los paquetes de las versiones publicadas, incluidos sus códigos fuente, t
 
 | Idioma | DOI |
 |---|---|
-| English | [10.5281/zenodo.25144672](https://doi.org/10.5281/zenodo.25144672) |
-| Español | [10.5281/zenodo.25144680](https://doi.org/10.5281/zenodo.25144680) |
-| Português | [10.5281/zenodo.25144633](https://doi.org/10.5281/zenodo.25144633) |
+| English | [10.5281/zenodo.25144671](https://doi.org/10.5281/zenodo.25144671) |
+| Español | [10.5281/zenodo.25144679](https://doi.org/10.5281/zenodo.25144679) |
+| Português | [10.5281/zenodo.25144632](https://doi.org/10.5281/zenodo.25144632) |
+
+
+## Documentación y guías de uso
+
+Para facilitar la implementación y gestión autónoma de identificadores persistentes ARK, se encuentran disponibles las siguientes guías de acceso abierto en Zenodo:
+
+- [Cómo solicitar un NAAN: guía práctica para la implementación de identificadores persistentes ARK](https://doi.org/10.5281/zenodo.25220409).
+- [Cómo instalar, configurar y usar Simple ARK (PubID): manual para OJS, OMP y OPS](https://doi.org/10.5281/zenodo.25314229).
 
 ## Nota aclaratoria sobre la numeración de las versiones del plugin para OJS
 
